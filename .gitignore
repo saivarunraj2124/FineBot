@@ -1,0 +1,13 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+venv/
+chroma_db/
+models/
+uploads/
+*.egg-info/
+.DS_Store
+dist/
+build/
+evaluation/results.json
